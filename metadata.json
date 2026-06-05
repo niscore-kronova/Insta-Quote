@@ -1,0 +1,6 @@
+{
+  "name": "InstaQuote",
+  "description": "An autonomous B2B estimator and quoting portal for custom fabrication, construction, and commercial printing. Parses spec sheets, blueprints, and CAD designs, calculating total cost with live audit controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
